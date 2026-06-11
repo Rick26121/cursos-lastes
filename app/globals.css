@@ -1,0 +1,10 @@
+@import "tailwindcss";
+.container {
+ width: 96%;
+ margin:auto;
+ 
+}
+@theme {
+ --color-primary: #028290;
+ --color-secondary: #353535;
+}
